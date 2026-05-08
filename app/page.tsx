@@ -18,6 +18,9 @@ import {
 import { FaInstagram, FaFacebook, FaLinkedin, FaXTwitter } from "react-icons/fa6";
 
 
+import Reveal from "@/components/Reveal";
+import Magnetic from "@/components/Magnetic";
+
 export default function Home() {
   return (
     <>
@@ -26,25 +29,36 @@ export default function Home() {
         <section className="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden border-b border-zinc-100">
           <div className="container-custom grid md:grid-cols-2 gap-12 items-center">
             <div className="relative z-10">
-              <span className="inline-block px-3 py-1 bg-brand-blue/10 text-brand-blue text-[10px] font-bold uppercase tracking-[0.2em] mb-6 border-l-2 border-brand-blue">
-                Established 2012
-              </span>
-              <h1 className="font-display text-6xl md:text-8xl font-black text-brand-dark leading-[0.9] mb-8 tracking-tighter">
-                YOUR VISION. <br />
-                <span className="text-brand-blue">OUR FOCUS.</span>
-              </h1>
-              <p className="text-lg md:text-xl text-zinc-500 mb-12 max-w-lg leading-relaxed font-medium">
-                Vision Points is a leading marketing communications agency specializing in OOH advertising, digital strategy, and brand transformation.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <a href="#work" className="px-10 py-5 bg-brand-navy text-white font-bold text-xs uppercase tracking-widest text-center transition-all hover:bg-brand-dark flex items-center justify-center gap-3 group">
-                  Explore Portfolio
-                  <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                </a>
-                <a href="/services" className="px-10 py-5 border border-zinc-200 text-brand-dark font-bold text-xs uppercase tracking-widest text-center transition-all hover:bg-zinc-50">
-                  Our Services
-                </a>
-              </div>
+              <Reveal delay={0.2}>
+                <span className="inline-block px-3 py-1 bg-brand-blue/10 text-brand-blue text-[10px] font-bold uppercase tracking-[0.2em] mb-6 border-l-2 border-brand-blue">
+                  Established 2012
+                </span>
+              </Reveal>
+              <Reveal delay={0.4}>
+                <h1 className="font-display text-5xl sm:text-7xl md:text-9xl font-black text-brand-dark leading-[0.85] mb-10 tracking-tighter uppercase">
+                  YOUR VISION. <br />
+                  <span className="text-brand-blue">OUR FOCUS.</span>
+                </h1>
+              </Reveal>
+              <Reveal delay={0.6}>
+                <p className="text-lg sm:text-xl md:text-2xl text-zinc-500 max-w-lg mb-12 font-medium leading-relaxed">
+                  Strategic Marketing Communications that bridge the gap between brands and their audiences.
+                </p>
+              </Reveal>
+              <Reveal delay={0.8}>
+                <div className="flex flex-col sm:flex-row gap-6">
+                  <Magnetic>
+                    <a href="#services" className="px-10 py-5 bg-brand-navy text-white font-bold text-xs uppercase tracking-widest hover:bg-brand-dark transition-all text-center inline-block w-full sm:w-auto">
+                      Our Services
+                    </a>
+                  </Magnetic>
+                  <Magnetic>
+                    <a href="#work" className="px-10 py-5 border border-zinc-200 text-brand-dark font-bold text-xs uppercase tracking-widest hover:bg-zinc-50 transition-all text-center inline-block w-full sm:w-auto">
+                      Explore Portfolio
+                    </a>
+                  </Magnetic>
+                </div>
+              </Reveal>
             </div>
 
             <div className="relative aspect-[4/5] md:aspect-square">
@@ -249,44 +263,44 @@ export default function Home() {
         </section>
 
         {/* Contact Section */}
-        <section id="contact" className="py-24 md:py-32 bg-white">
+        <section id="contact" className="py-16 md:py-32 bg-white">
           <div className="container-custom">
-            <div className="bg-black p-12 md:p-24 relative overflow-hidden">
+            <div className="bg-black p-6 sm:p-12 md:p-24 relative overflow-hidden">
               <div className="absolute top-0 right-0 w-96 h-96 bg-brand-blue/10 -mr-48 -mt-48 rotate-45" />
 
               <div className="relative z-10 grid md:grid-cols-2 gap-24">
                 <div>
-                  <h2 className="font-display text-5xl md:text-6xl font-black text-white mb-10 tracking-tighter uppercase leading-[0.9]">
+                  <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-black text-white mb-8 tracking-tighter uppercase leading-[0.9]">
                     LET'S BUILD <br />
                     THE FUTURE.
                   </h2>
-                  <p className="text-zinc-400 mb-16 text-xl font-medium max-w-sm">
+                  <p className="text-zinc-400 mb-12 text-lg sm:text-xl font-medium max-w-sm">
                     Ready to elevate your brand's presence? Our team is standing by to develop a custom strategy for your business.
                   </p>
 
-                  <div className="space-y-10">
-                    <div className="flex items-center gap-6 text-white group">
-                      <div className="w-12 h-12 border border-white/10 flex items-center justify-center group-hover:border-brand-accent transition-colors">
-                        <Mail className="w-5 h-5 text-brand-accent" />
+                  <div className="space-y-8">
+                    <div className="flex items-center gap-4 sm:gap-6 text-white group">
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 border border-white/10 flex items-center justify-center group-hover:border-brand-accent transition-colors flex-shrink-0">
+                        <Mail className="w-4 h-4 sm:w-5 sm:h-5 text-brand-accent" />
                       </div>
-                      <span className="text-sm font-bold tracking-widest uppercase">hello@visionpointsng.com</span>
+                      <span className="text-xs sm:text-sm font-bold tracking-widest uppercase break-all">hello@visionpointsng.com</span>
                     </div>
-                    <div className="flex items-center gap-6 text-white group">
-                      <div className="w-12 h-12 border border-white/10 flex items-center justify-center group-hover:border-brand-accent transition-colors">
-                        <Phone className="w-5 h-5 text-brand-accent" />
+                    <div className="flex items-center gap-4 sm:gap-6 text-white group">
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 border border-white/10 flex items-center justify-center group-hover:border-brand-accent transition-colors flex-shrink-0">
+                        <Phone className="w-4 h-4 sm:w-5 sm:h-5 text-brand-accent" />
                       </div>
-                      <span className="text-sm font-bold tracking-widest uppercase">+234 (0) 800 VISION</span>
+                      <span className="text-xs sm:text-sm font-bold tracking-widest uppercase">+234 (0) 800 VISION</span>
                     </div>
-                    <div className="flex items-center gap-6 text-white group">
-                      <div className="w-12 h-12 border border-white/10 flex items-center justify-center group-hover:border-brand-accent transition-colors">
-                        <MapPin className="w-5 h-5 text-brand-accent" />
+                    <div className="flex items-center gap-4 sm:gap-6 text-white group">
+                      <div className="w-10 h-10 sm:w-12 sm:h-12 border border-white/10 flex items-center justify-center group-hover:border-brand-accent transition-colors flex-shrink-0">
+                        <MapPin className="w-4 h-4 sm:w-5 sm:h-5 text-brand-accent" />
                       </div>
-                      <span className="text-sm font-bold tracking-widest uppercase">LAGOS, NIGERIA</span>
+                      <span className="text-xs sm:text-sm font-bold tracking-widest uppercase">LAGOS, NIGERIA</span>
                     </div>
                   </div>
                 </div>
 
-                <div className="bg-white/5 p-12 border border-white/10 backdrop-blur-sm">
+                <div className="bg-white/5 p-6 sm:p-12 border border-white/10 backdrop-blur-sm">
                   <form className="space-y-6">
                     <div className="space-y-2">
                       <label className="text-[10px] font-black uppercase tracking-[0.3em] text-zinc-500">Full Name</label>

@@ -5,6 +5,7 @@ import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
+import Logo from "./Logo";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -30,9 +31,9 @@ export default function Navbar() {
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? "bg-white/90 backdrop-blur-md border-b border-zinc-200 py-4" : "bg-white border-b border-zinc-100 py-6"
       }`}>
       <div className="container-custom flex items-center justify-between">
-        <Link href="/" className="flex items-center gap-2">
-          <div className="w-8 h-8 bg-brand-navy flex items-center justify-center text-white font-bold">V</div>
-          <span className="font-display text-xl font-bold tracking-tight text-brand-dark uppercase">VISION POINTS</span>
+        <Link href="/" className="flex items-center gap-3 group">
+          <Logo className="w-8 h-8 md:w-10 md:h-10 text-brand-navy group-hover:text-brand-blue transition-colors" />
+          <span className="font-display text-lg md:text-xl font-bold tracking-tight text-brand-dark uppercase">VISION POINTS</span>
         </Link>
 
         <div className="hidden md:flex items-center gap-8 text-brand-dark">
