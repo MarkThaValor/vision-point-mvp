@@ -37,11 +37,11 @@ export default function ServicesPage() {
           <span className="inline-block px-3 py-1 bg-brand-blue/10 text-brand-blue text-[10px] font-bold uppercase tracking-[0.2em] mb-6 border-l-2 border-brand-blue">
             Our Expertise
           </span>
-          <h1 className="font-display text-6xl md:text-8xl font-black text-brand-dark leading-[0.9] mb-8 tracking-tighter uppercase">
+          <h1 className="font-display text-4xl sm:text-6xl md:text-8xl font-black text-brand-dark leading-[0.9] mb-8 tracking-tighter uppercase">
             What We <br />
             <span className="text-brand-blue">Do Best.</span>
           </h1>
-          <p className="text-xl md:text-2xl text-zinc-500 max-w-3xl leading-relaxed font-medium">
+          <p className="text-lg sm:text-xl md:text-2xl text-zinc-500 max-w-3xl leading-relaxed font-medium">
             We provide integrated marketing solutions that blend traditional reach with digital precision to deliver unparalleled business results.
           </p>
         </div>
@@ -51,11 +51,11 @@ export default function ServicesPage() {
       <section className="py-12">
         <div className="container-custom">
           {services.map((service, i) => (
-            <div key={service.id} id={service.id} className={`py-24 md:py-32 flex flex-col ${i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"} gap-24 items-center border-b border-zinc-100 last:border-0 scroll-mt-32`}>
+            <div key={service.id} id={service.id} className={`py-24 md:py-32 flex flex-col ${i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"} gap-12 md:gap-24 items-center border-b border-zinc-100 last:border-0 scroll-mt-32`}>
               <div className="flex-1">
                 <div className="text-brand-blue mb-8">{service.icon}</div>
-                <h2 className="text-4xl md:text-5xl font-black text-brand-dark mb-8 tracking-tight uppercase leading-none">{service.title}</h2>
-                <p className="text-xl text-zinc-500 mb-12 font-medium leading-relaxed">{service.desc}</p>
+                <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-brand-dark mb-8 tracking-tight uppercase leading-none">{service.title}</h2>
+                <p className="text-lg sm:text-xl text-zinc-500 mb-12 font-medium leading-relaxed">{service.desc}</p>
                 <ul className="grid grid-cols-2 gap-y-6 gap-x-8">
                   {service.features.map((feature, index) => (
                     <li key={index} className="flex items-center gap-3">

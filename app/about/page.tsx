@@ -12,11 +12,11 @@ export default function AboutPage() {
           <span className="inline-block px-3 py-1 bg-brand-blue/10 text-brand-blue text-[10px] font-bold uppercase tracking-[0.2em] mb-6 border-l-2 border-brand-blue">
             Who We Are
           </span>
-          <h1 className="font-display text-6xl md:text-8xl font-black text-brand-dark leading-[0.9] mb-8 tracking-tighter uppercase">
+          <h1 className="font-display text-4xl sm:text-6xl md:text-8xl font-black text-brand-dark leading-[0.9] mb-8 tracking-tighter uppercase">
             Pioneering <br />
             <span className="text-brand-blue">Excellence.</span>
           </h1>
-          <p className="text-xl md:text-2xl text-zinc-500 max-w-3xl leading-relaxed font-medium">
+          <p className="text-lg sm:text-xl md:text-2xl text-zinc-500 max-w-3xl leading-relaxed font-medium">
             Vision Points is more than a marketing agency. We are strategic partners dedicated to transforming brands through innovative OOH and digital communications.
           </p>
         </div>
@@ -24,7 +24,7 @@ export default function AboutPage() {
 
       {/* Story Section */}
       <section className="py-24 md:py-32 bg-zinc-50">
-        <div className="container-custom grid md:grid-cols-2 gap-24 items-center">
+        <div className="container-custom grid md:grid-cols-2 gap-12 md:gap-24 items-center">
           <div className="relative aspect-square border border-zinc-200 bg-white p-4">
             <div className="relative w-full h-full grayscale hover:grayscale-0 transition-all duration-1000">
               <Image

@@ -17,10 +17,10 @@ export default function Logo({ className = "w-10 h-10" }: { className?: string }
           strokeLinecap="round"
           strokeLinejoin="round"
         />
-        
+
         {/* The "Point" / Pupil */}
         <circle cx="50" cy="50" r="18" fill="currentColor" />
-        
+
         {/* Stylized V in the Pupil */}
         <path
           d="M40 45L50 55L60 45"

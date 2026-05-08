@@ -1,5 +1,6 @@
 import { FaInstagram, FaFacebook, FaLinkedin, FaXTwitter } from "react-icons/fa6";
 import Link from "next/link";
+import Logo from "./Logo";
 
 export default function Footer() {
   return (
@@ -8,8 +9,8 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-20 mb-32">
           <div className="col-span-1 md:col-span-1">
             <div className="flex items-center gap-3 mb-10">
-              <div className="w-8 h-8 bg-brand-navy flex items-center justify-center text-white text-[12px] font-black">V</div>
-              <span className="font-display text-xl font-black tracking-tight text-brand-dark uppercase">VISION POINTS</span>
+              <Logo className="w-10 h-10 text-brand-navy" />
+              <span className="font-display text-xl font-bold tracking-tight text-brand-dark uppercase">VISION POINTS</span>
             </div>
             <p className="text-zinc-500 text-sm leading-relaxed mb-10 font-medium">
               Providing innovative marketing communications solutions since 2012. Your vision is our focus.
